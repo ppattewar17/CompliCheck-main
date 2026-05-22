@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CompliCheck Neural Scanner",
+  "version": "1.0",
+  "description": "Scan e-commerce item compliance via CompliCheck with one click.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Scan Product"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ]
+}
